@@ -1,0 +1,17 @@
+.venv/
+.venv-windows/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.wav
+*.mp3
+*.flac
+*.egg-info/
+dist/
+build/
+.env
+*.log
+Guide.md
+tests/
+test.py
